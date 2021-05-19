@@ -8,7 +8,6 @@ application data once a month.<br>
 It’s necessary to implement Bill Calculation solution for preparation of Bills for clients, 
 by reading of USAGES table and filling the tables in BILL_CALC schema as on Picture2.png, to have 
 calculation results detailed in three levels hierarchy.<br><br>
-
 Solution should be implemented by DB stored package(s). It has to allow launching of Bill 
 Calculation process for particular month and year, for single or all client(s). 
 Solution shall be applicable for mass calculation process, assuming USAGES table can contain 
@@ -29,7 +28,7 @@ If they are in the same database, then locally suffixed PL/SQL procedures can be
 than is suggested to use procedures with Remote keyword in its name and static or dynamic database link 
 usage. This link is used during direct session from the first to the second database instance (instance that contains BILL_* tables).
 
-Please, until this wiki page would have been finished, use descriptions in comments of the _Solution3.sql_ and  _Solution3_procs_pkg.sql_ files.
+**Please, until this wiki page would have been finished, use descriptions in comments of the _Solution3.sql_ and  _Solution3_procs_pkg.sql_ files.**
 
 Solution files are:
 1. Solution3.sql
