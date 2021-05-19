@@ -7,13 +7,13 @@ Picture1.png illustrates this table which is stored in schema USAGE_MGMT. It is 
 application data once a month.<br>
 It’s necessary to implement Bill Calculation solution for preparation of Bills for clients, 
 by reading of USAGES table and filling the tables in BILL_CALC schema as on Picture2.png, to have 
-calculation results detailed in three levels hierarchy.<br><br>
+calculation results detailed in three levels hierarchy.<br>
 Solution should be implemented by DB stored package(s). It has to allow launching of Bill 
 Calculation process for particular month and year, for single or all client(s). 
 Solution shall be applicable for mass calculation process, assuming USAGES table can contain 
 billions of records for different clients and usage dates. Process shall not stop if PRICE 
 column is empty for some usage record, but error should be logged and calculation process must 
-continue for next client.<br><br>
+continue for next client.<br>
 Assuming USAGE_MGMT and BILL_CALC schemas are in different Oracle DB instances and sys/dba admin 
 rights are granted for both, provide DDL scripts for necessary DB entities creation, including 
 (but not limited to) DB link, Grants, Packages specifications and bodies, Table Indexes etc.
